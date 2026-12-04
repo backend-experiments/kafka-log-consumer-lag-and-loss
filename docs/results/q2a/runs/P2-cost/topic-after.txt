@@ -1,0 +1,4 @@
+Topic: q2a-013946-28108	TopicId: 6uC7Pr7FQpKa7FU2ulx7Ew	PartitionCount: 3	ReplicationFactor: 3	Configs: min.insync.replicas=2,unclean.leader.election.enable=false
+	Topic: q2a-013946-28108	Partition: 0	Leader: 3	Replicas: 1,2,3	Isr: 3,1,2	Elr: 	LastKnownElr: 
+	Topic: q2a-013946-28108	Partition: 1	Leader: 3	Replicas: 2,3,1	Isr: 3,1,2	Elr: 	LastKnownElr: 
+	Topic: q2a-013946-28108	Partition: 2	Leader: 3	Replicas: 3,1,2	Isr: 3,1,2	Elr: 	LastKnownElr: 

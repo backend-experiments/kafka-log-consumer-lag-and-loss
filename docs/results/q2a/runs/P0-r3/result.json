@@ -1,0 +1,24 @@
+{
+  "producerExplicit" : {
+    "acks" : "0",
+    "bootstrap.servers" : "localhost:19092,localhost:29092,localhost:39092",
+    "enable.idempotence" : "false",
+    "key.serializer" : "org.apache.kafka.common.serialization.StringSerializer",
+    "value.serializer" : "org.apache.kafka.common.serialization.StringSerializer"
+  },
+  "killedLeaderId" : 3,
+  "attempted" : 300000,
+  "acked" : 300000,
+  "errored" : 0,
+  "pendingAfterClose" : 0,
+  "errorTypes" : { },
+  "isrWaitMs" : 18,
+  "endOffsets" : "{q2a-012559-29420-0=100073, q2a-012559-29420-2=99696, q2a-012559-29420-1=100108}",
+  "foundUnique" : 299877,
+  "ackedLost" : 123,
+  "attemptLost" : 123,
+  "dupKeys" : 0,
+  "dupExtraRecords" : 0,
+  "erroredButPresent" : 0,
+  "killed" : [ "kexp-q2a-broker-3" ]
+}

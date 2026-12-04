@@ -1,0 +1,200 @@
+2026-12-05T01:43:05.470+09:00  INFO 85648 --- [           main] exp.q2b.Q2bApp                           : Starting Q2bApp v0.1.0 using Java 17.0.15 with PID 85648 (<work>/kafka-log-consumer-lag-and-loss/build/libs/exp.jar started by <user> in <work>/kafka-log-consumer-lag-and-loss)
+2026-12-05T01:43:05.472+09:00  INFO 85648 --- [           main] exp.q2b.Q2bApp                           : No active profile set, falling back to 1 default profile: "default"
+2026-12-05T01:43:05.814+09:00  INFO 85648 --- [           main] o.a.k.clients.admin.AdminClientConfig    : AdminClientConfig values: 
+	auto.include.jmx.reporter = true
+	bootstrap.controllers = []
+	bootstrap.servers = [localhost:9092]
+	client.dns.lookup = use_all_dns_ips
+	client.id = 
+	connections.max.idle.ms = 300000
+	default.api.timeout.ms = 60000
+	enable.metrics.push = true
+	metadata.max.age.ms = 300000
+	metadata.recovery.strategy = none
+	metric.reporters = []
+	metrics.num.samples = 2
+	metrics.recording.level = INFO
+	metrics.sample.window.ms = 30000
+	receive.buffer.bytes = 65536
+	reconnect.backoff.max.ms = 1000
+	reconnect.backoff.ms = 50
+	request.timeout.ms = 30000
+	retries = 2147483647
+	retry.backoff.max.ms = 1000
+	retry.backoff.ms = 100
+	sasl.client.callback.handler.class = null
+	sasl.jaas.config = null
+	sasl.kerberos.kinit.cmd = /usr/bin/kinit
+	sasl.kerberos.min.time.before.relogin = 60000
+	sasl.kerberos.service.name = null
+	sasl.kerberos.ticket.renew.jitter = 0.05
+	sasl.kerberos.ticket.renew.window.factor = 0.8
+	sasl.login.callback.handler.class = null
+	sasl.login.class = null
+	sasl.login.connect.timeout.ms = null
+	sasl.login.read.timeout.ms = null
+	sasl.login.refresh.buffer.seconds = 300
+	sasl.login.refresh.min.period.seconds = 60
+	sasl.login.refresh.window.factor = 0.8
+	sasl.login.refresh.window.jitter = 0.05
+	sasl.login.retry.backoff.max.ms = 10000
+	sasl.login.retry.backoff.ms = 100
+	sasl.mechanism = GSSAPI
+	sasl.oauthbearer.clock.skew.seconds = 30
+	sasl.oauthbearer.expected.audience = null
+	sasl.oauthbearer.expected.issuer = null
+	sasl.oauthbearer.header.urlencode = false
+	sasl.oauthbearer.jwks.endpoint.refresh.ms = 3600000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.max.ms = 10000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.ms = 100
+	sasl.oauthbearer.jwks.endpoint.url = null
+	sasl.oauthbearer.scope.claim.name = scope
+	sasl.oauthbearer.sub.claim.name = sub
+	sasl.oauthbearer.token.endpoint.url = null
+	security.protocol = PLAINTEXT
+	security.providers = null
+	send.buffer.bytes = 131072
+	socket.connection.setup.timeout.max.ms = 30000
+	socket.connection.setup.timeout.ms = 10000
+	ssl.cipher.suites = null
+	ssl.enabled.protocols = [TLSv1.2, TLSv1.3]
+	ssl.endpoint.identification.algorithm = https
+	ssl.engine.factory.class = null
+	ssl.key.password = null
+	ssl.keymanager.algorithm = SunX509
+	ssl.keystore.certificate.chain = null
+	ssl.keystore.key = null
+	ssl.keystore.location = null
+	ssl.keystore.password = null
+	ssl.keystore.type = JKS
+	ssl.protocol = TLSv1.3
+	ssl.provider = null
+	ssl.secure.random.implementation = null
+	ssl.trustmanager.algorithm = PKIX
+	ssl.truststore.certificates = null
+	ssl.truststore.location = null
+	ssl.truststore.password = null
+	ssl.truststore.type = JKS
+
+2026-12-05T01:43:05.900+09:00  INFO 85648 --- [           main] o.a.kafka.common.utils.AppInfoParser     : Kafka version: 3.9.1
+2026-12-05T01:43:05.901+09:00  INFO 85648 --- [           main] o.a.kafka.common.utils.AppInfoParser     : Kafka commitId: f745dfdcee2b9851
+2026-12-05T01:43:05.901+09:00  INFO 85648 --- [           main] o.a.kafka.common.utils.AppInfoParser     : Kafka startTimeMs: 1796402585899
+2026-12-05T01:43:06.277+09:00  INFO 85648 --- [           main] o.a.k.clients.consumer.ConsumerConfig    : ConsumerConfig values: 
+	allow.auto.create.topics = true
+	auto.commit.interval.ms = 5000
+	auto.include.jmx.reporter = true
+	auto.offset.reset = earliest
+	bootstrap.servers = [localhost:9092]
+	check.crcs = true
+	client.dns.lookup = use_all_dns_ips
+	client.id = consumer-q2b-K1-014302-15132-g-1
+	client.rack = 
+	connections.max.idle.ms = 540000
+	default.api.timeout.ms = 60000
+	enable.auto.commit = false
+	enable.metrics.push = true
+	exclude.internal.topics = true
+	fetch.max.bytes = 52428800
+	fetch.max.wait.ms = 500
+	fetch.min.bytes = 1
+	group.id = q2b-K1-014302-15132-g
+	group.instance.id = null
+	group.protocol = classic
+	group.remote.assignor = null
+	heartbeat.interval.ms = 3000
+	interceptor.classes = []
+	internal.leave.group.on.close = true
+	internal.throw.on.fetch.stable.offset.unsupported = false
+	isolation.level = read_uncommitted
+	key.deserializer = class org.apache.kafka.common.serialization.StringDeserializer
+	max.partition.fetch.bytes = 1048576
+	max.poll.interval.ms = 300000
+	max.poll.records = 500
+	metadata.max.age.ms = 300000
+	metadata.recovery.strategy = none
+	metric.reporters = []
+	metrics.num.samples = 2
+	metrics.recording.level = INFO
+	metrics.sample.window.ms = 30000
+	partition.assignment.strategy = [class org.apache.kafka.clients.consumer.RangeAssignor, class org.apache.kafka.clients.consumer.CooperativeStickyAssignor]
+	receive.buffer.bytes = 65536
+	reconnect.backoff.max.ms = 1000
+	reconnect.backoff.ms = 50
+	request.timeout.ms = 30000
+	retry.backoff.max.ms = 1000
+	retry.backoff.ms = 100
+	sasl.client.callback.handler.class = null
+	sasl.jaas.config = null
+	sasl.kerberos.kinit.cmd = /usr/bin/kinit
+	sasl.kerberos.min.time.before.relogin = 60000
+	sasl.kerberos.service.name = null
+	sasl.kerberos.ticket.renew.jitter = 0.05
+	sasl.kerberos.ticket.renew.window.factor = 0.8
+	sasl.login.callback.handler.class = null
+	sasl.login.class = null
+	sasl.login.connect.timeout.ms = null
+	sasl.login.read.timeout.ms = null
+	sasl.login.refresh.buffer.seconds = 300
+	sasl.login.refresh.min.period.seconds = 60
+	sasl.login.refresh.window.factor = 0.8
+	sasl.login.refresh.window.jitter = 0.05
+	sasl.login.retry.backoff.max.ms = 10000
+	sasl.login.retry.backoff.ms = 100
+	sasl.mechanism = GSSAPI
+	sasl.oauthbearer.clock.skew.seconds = 30
+	sasl.oauthbearer.expected.audience = null
+	sasl.oauthbearer.expected.issuer = null
+	sasl.oauthbearer.header.urlencode = false
+	sasl.oauthbearer.jwks.endpoint.refresh.ms = 3600000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.max.ms = 10000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.ms = 100
+	sasl.oauthbearer.jwks.endpoint.url = null
+	sasl.oauthbearer.scope.claim.name = scope
+	sasl.oauthbearer.sub.claim.name = sub
+	sasl.oauthbearer.token.endpoint.url = null
+	security.protocol = PLAINTEXT
+	security.providers = null
+	send.buffer.bytes = 131072
+	session.timeout.ms = 45000
+	socket.connection.setup.timeout.max.ms = 30000
+	socket.connection.setup.timeout.ms = 10000
+	ssl.cipher.suites = null
+	ssl.enabled.protocols = [TLSv1.2, TLSv1.3]
+	ssl.endpoint.identification.algorithm = https
+	ssl.engine.factory.class = null
+	ssl.key.password = null
+	ssl.keymanager.algorithm = SunX509
+	ssl.keystore.certificate.chain = null
+	ssl.keystore.key = null
+	ssl.keystore.location = null
+	ssl.keystore.password = null
+	ssl.keystore.type = JKS
+	ssl.protocol = TLSv1.3
+	ssl.provider = null
+	ssl.secure.random.implementation = null
+	ssl.trustmanager.algorithm = PKIX
+	ssl.truststore.certificates = null
+	ssl.truststore.location = null
+	ssl.truststore.password = null
+	ssl.truststore.type = JKS
+	value.deserializer = class org.apache.kafka.common.serialization.StringDeserializer
+
+2026-12-05T01:43:06.310+09:00  INFO 85648 --- [           main] o.a.k.c.t.i.KafkaMetricsCollector        : initializing Kafka metrics collector
+2026-12-05T01:43:06.350+09:00  INFO 85648 --- [           main] o.a.kafka.common.utils.AppInfoParser     : Kafka version: 3.9.1
+2026-12-05T01:43:06.350+09:00  INFO 85648 --- [           main] o.a.kafka.common.utils.AppInfoParser     : Kafka commitId: f745dfdcee2b9851
+2026-12-05T01:43:06.350+09:00  INFO 85648 --- [           main] o.a.kafka.common.utils.AppInfoParser     : Kafka startTimeMs: 1796402586350
+2026-12-05T01:43:06.351+09:00  INFO 85648 --- [           main] o.a.k.c.c.i.ClassicKafkaConsumer         : [Consumer clientId=consumer-q2b-K1-014302-15132-g-1, groupId=q2b-K1-014302-15132-g] Subscribed to topic(s): q2b-K1-014302-15132
+2026-12-05T01:43:06.367+09:00  INFO 85648 --- [           main] exp.q2b.Q2bApp                           : Started Q2bApp in 1.127 seconds (process running for 1.379)
+2026-12-05T01:43:06.378+09:00  INFO 85648 --- [      q2b-0-C-1] org.apache.kafka.clients.Metadata        : [Consumer clientId=consumer-q2b-K1-014302-15132-g-1, groupId=q2b-K1-014302-15132-g] Cluster ID: 5L6g3nShT-eMCtK--X86sw
+2026-12-05T01:43:06.379+09:00  INFO 85648 --- [      q2b-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-q2b-K1-014302-15132-g-1, groupId=q2b-K1-014302-15132-g] Discovered group coordinator localhost:9092 (id: 2147483646 rack: null)
+2026-12-05T01:43:06.380+09:00  INFO 85648 --- [      q2b-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-q2b-K1-014302-15132-g-1, groupId=q2b-K1-014302-15132-g] (Re-)joining group
+2026-12-05T01:43:06.401+09:00  INFO 85648 --- [      q2b-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-q2b-K1-014302-15132-g-1, groupId=q2b-K1-014302-15132-g] Request joining group due to: need to re-join with the given member-id: consumer-q2b-K1-014302-15132-g-1-949b8e4e-c66d-4c6c-8474-d1f6dc7e09c7
+2026-12-05T01:43:06.402+09:00  INFO 85648 --- [      q2b-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-q2b-K1-014302-15132-g-1, groupId=q2b-K1-014302-15132-g] (Re-)joining group
+2026-12-05T01:43:06.406+09:00  INFO 85648 --- [      q2b-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-q2b-K1-014302-15132-g-1, groupId=q2b-K1-014302-15132-g] Successfully joined group with generation Generation{generationId=1, memberId='consumer-q2b-K1-014302-15132-g-1-949b8e4e-c66d-4c6c-8474-d1f6dc7e09c7', protocol='range'}
+2026-12-05T01:43:06.412+09:00  INFO 85648 --- [      q2b-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-q2b-K1-014302-15132-g-1, groupId=q2b-K1-014302-15132-g] Finished assignment for group at generation 1: {consumer-q2b-K1-014302-15132-g-1-949b8e4e-c66d-4c6c-8474-d1f6dc7e09c7=Assignment(partitions=[q2b-K1-014302-15132-0])}
+2026-12-05T01:43:06.421+09:00  INFO 85648 --- [      q2b-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-q2b-K1-014302-15132-g-1, groupId=q2b-K1-014302-15132-g] Successfully synced group in generation Generation{generationId=1, memberId='consumer-q2b-K1-014302-15132-g-1-949b8e4e-c66d-4c6c-8474-d1f6dc7e09c7', protocol='range'}
+2026-12-05T01:43:06.422+09:00  INFO 85648 --- [      q2b-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-q2b-K1-014302-15132-g-1, groupId=q2b-K1-014302-15132-g] Notifying assignor about the new Assignment(partitions=[q2b-K1-014302-15132-0])
+2026-12-05T01:43:06.424+09:00  INFO 85648 --- [      q2b-0-C-1] k.c.c.i.ConsumerRebalanceListenerInvoker : [Consumer clientId=consumer-q2b-K1-014302-15132-g-1, groupId=q2b-K1-014302-15132-g] Adding newly assigned partitions: q2b-K1-014302-15132-0
+2026-12-05T01:43:06.435+09:00  INFO 85648 --- [      q2b-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-q2b-K1-014302-15132-g-1, groupId=q2b-K1-014302-15132-g] Found no committed offset for partition q2b-K1-014302-15132-0
+2026-12-05T01:43:06.446+09:00  INFO 85648 --- [      q2b-0-C-1] o.a.k.c.c.internals.SubscriptionState    : [Consumer clientId=consumer-q2b-K1-014302-15132-g-1, groupId=q2b-K1-014302-15132-g] Resetting offset for partition q2b-K1-014302-15132-0 to position FetchPosition{offset=0, offsetEpoch=Optional.empty, currentLeader=LeaderAndEpoch{leader=Optional[localhost:9092 (id: 1 rack: null)], epoch=0}}.
+2026-12-05T01:43:06.449+09:00  INFO 85648 --- [      q2b-0-C-1] o.s.k.l.KafkaMessageListenerContainer    : q2b-K1-014302-15132-g: partitions assigned: [q2b-K1-014302-15132-0]

@@ -1,0 +1,25 @@
+{
+  "producerExplicit" : {
+    "acks" : "all",
+    "bootstrap.servers" : "localhost:19092,localhost:29092,localhost:39092",
+    "enable.idempotence" : "true",
+    "key.serializer" : "org.apache.kafka.common.serialization.StringSerializer",
+    "value.serializer" : "org.apache.kafka.common.serialization.StringSerializer"
+  },
+  "killedLeaderId" : 1,
+  "attempted" : 300000,
+  "acked" : 300000,
+  "errored" : 0,
+  "pendingAfterClose" : 0,
+  "errorTypes" : { },
+  "probe" : [ "1001,ok", "2001,ok", "3001,ok", "4001,ok", "5002,ok", "6002,ok", "7002,ok", "8002,ok", "9002,ok", "10003,ok", "11003,ok", "12003,ok", "13003,ok", "14003,ok", "15003,ok", "16003,ok", "17003,ok", "18003,ok", "19004,ok", "20394,TimeoutException", "21394,TimeoutException", "22394,TimeoutException", "23394,TimeoutException", "24394,TimeoutException", "25395,TimeoutException", "26396,NotEnoughReplicasException", "27396,NotEnoughReplicasException", "28396,NotEnoughReplicasException", "29396,NotEnoughReplicasException", "30396,NotEnoughReplicasException", "31396,NotEnoughReplicasException", "32397,NotEnoughReplicasException", "33398,NotEnoughReplicasException", "34398,NotEnoughReplicasException", "35398,NotEnoughReplicasException", "36399,NotEnoughReplicasException", "37399,NotEnoughReplicasException", "38400,NotEnoughReplicasException", "39401,NotEnoughReplicasException", "40401,NotEnoughReplicasException", "41401,NotEnoughReplicasException", "42402,NotEnoughReplicasException", "43402,NotEnoughReplicasException", "44402,ok", "45403,ok", "46403,ok", "47404,ok", "48405,ok", "49405,ok", "50405,ok", "51406,ok", "52406,ok", "53406,ok", "54407,ok", "55408,ok", "56409,ok", "57409,ok", "58410,ok", "59411,ok" ],
+  "isrWaitMs" : 4,
+  "endOffsets" : "{q2a-013946-28108-0=100134, q2a-013946-28108-1=100170, q2a-013946-28108-2=99696}",
+  "foundUnique" : 300000,
+  "ackedLost" : 0,
+  "attemptLost" : 0,
+  "dupKeys" : 0,
+  "dupExtraRecords" : 0,
+  "erroredButPresent" : 0,
+  "killed" : [ "kexp-q2a-broker-1", "kexp-q2a-broker-2" ]
+}

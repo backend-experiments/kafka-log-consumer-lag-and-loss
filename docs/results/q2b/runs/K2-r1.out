@@ -1,0 +1,2 @@
+<work>/kafka-log-consumer-lag-and-loss/scripts/q2b-run.sh: line 21: 85644 Killed: 9                  java -Xmx512m -jar "$JAR" q2b-app $APPARGS > "$OUT/app-1.log" 2>&1
+Q2B {n=3000, processedLines=3000, lost=0, dupIds=0, dupExtra=0}

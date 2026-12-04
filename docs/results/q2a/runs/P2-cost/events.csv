@@ -1,0 +1,8 @@
+t_ms,event,detail
+20503,kill,kexp-q2a-broker-1 0:kexp-q2a-broker-1
+20600,kill,kexp-q2a-broker-2 0:kexp-q2a-broker-2
+40466,start,kexp-q2a-broker-1 0:kexp-q2a-broker-1
+40562,start,kexp-q2a-broker-2 0:kexp-q2a-broker-2
+60209,send_loop_end,300000
+60250,producer_closed,
+60263,isr_full_or_timeout,4

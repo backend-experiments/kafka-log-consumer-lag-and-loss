@@ -1,0 +1,8 @@
+t_ms,event,detail
+617,connector_put,{"name":"es-sink-q3-e1-021920-17270";"config":{"connector.class":"io.confluent.connect.elasticsearch.ElasticsearchSinkConnector";"tasks.max":"1";"topics":"q3-e1-021920-17270";"connection.url":"http://
+1687,task_state,RUNNING
+2072,task_state,RUNNING
+33942,es_pause,0:kexp-q3-es
+92260,es_unpause,0:kexp-q3-es
+200366,task_state,ERR
+1331063,timeout,
