@@ -48,17 +48,25 @@ try:
     import matplotlib
     matplotlib.use("Agg")
     import matplotlib.pyplot as plt
+    # 한글 글꼴: 있으면 쓰고 없으면 matplotlib 기본 글꼴로 넘어간다
+    matplotlib.rcParams["font.family"] = ["AppleGothic", "Apple SD Gothic Neo", "NanumGothic", "Noto Sans CJK KR", "DejaVu Sans"]
+    matplotlib.rcParams["axes.unicode_minus"] = False
     fig, ax = plt.subplots(2, 1, figsize=(10, 7), sharex=True)
-    for d in ["A-120-r1", "B-120-r1", "Bp-120-r1", "C-120-r1"]:
+    names = {"A-120-r1": "출발 구성",
+             "B-120-r1": "종류별 파티션 + 스레드 3",
+             "Bp-120-r1": "종류별 파티션 + 스레드 1 (1회차, 느린 따라잡기)",
+             "C-120-r1": "버퍼 상한 1만"}
+    for d, name in names.items():
         p = os.path.join(runs, d, "timeline.csv")
         if not os.path.exists(p):
             continue
         t, lag, buf, heap = [], [], [], []
         for x in csv.DictReader(open(p)):
             t.append(int(x["t_ms"]) / 1000); lag.append(int(x["applog_lag"])); buf.append(int(x["buffer_len"]))
-        ax[0].plot(t, lag, label=d); ax[1].plot(t, buf, label=d)
-    ax[0].set_ylabel("APPLOG lag (records)"); ax[1].set_ylabel("output buffer length"); ax[1].set_xlabel("seconds since app start")
-    ax[0].legend(); ax[1].legend(); ax[0].set_title("Q1: block 120 s, lag vs output buffer")
+        st = {"C-120-r1": dict(linestyle="--", linewidth=1.2), "A-120-r1": dict(linewidth=3, alpha=0.6)}.get(d, dict(linewidth=1.5))
+        ax[0].plot(t, lag, label=name, **st); ax[1].plot(t, buf, label=name, **st)
+    ax[0].set_ylabel("로그 랙 (건)"); ax[1].set_ylabel("출력 버퍼 길이 (건)"); ax[1].set_xlabel("앱 시작 뒤 경과 (초)")
+    ax[0].legend(); ax[1].legend(); ax[0].set_title("Q1 리스너 120초 막힘: 로그 랙과 출력 버퍼 (구성마다 1회차)")
     fig.tight_layout(); fig.savefig(os.path.join(base, "q1_timeline.png"), dpi=110)
     if A:
         fig, ax = plt.subplots(figsize=(6, 4))
