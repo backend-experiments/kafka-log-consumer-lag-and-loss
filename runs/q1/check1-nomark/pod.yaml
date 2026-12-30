@@ -1,0 +1,22 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: kexp-consumer
+  namespace: kexp
+  labels: {app: kexp-consumer, cfg: unbounded}
+spec:
+  restartPolicy: Always
+  terminationGracePeriodSeconds: 5
+  containers:
+    - name: consumer
+      image: kexp-app:local
+      imagePullPolicy: Never
+      args: ["consumer", "--spring.kafka.bootstrap-servers=192.168.5.15:29092", "--app.topic=q1-check1-nomark-005858", "--app.out=/out"]
+      env:
+        - {name: JAVA_OPTS, value: ""}
+      volumeMounts: [{name: out, mountPath: /out}]
+      resources:
+        requests: {memory: 128Mi}
+  volumes:
+    - name: out
+      hostPath: {path: /tmp/kexp-runs/check1-nomark, type: DirectoryOrCreate}

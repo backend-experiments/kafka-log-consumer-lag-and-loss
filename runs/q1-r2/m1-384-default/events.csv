@@ -1,0 +1,9 @@
+epoch_ms,event
+1796575867183,prep cfg=c1 topic=q1-m1-384-default-015107
+1796575869250,measure kind=main live_s=60
+1796575876430,baseline_start
+1796575906501,producer_start
+1796576031819,producer_end
+1796576061978,snapshot
+1796576065826,measured
+1796576079673,finished

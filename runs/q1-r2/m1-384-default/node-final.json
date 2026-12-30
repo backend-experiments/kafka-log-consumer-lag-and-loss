@@ -1,0 +1,130 @@
+{
+ "apiVersion": "v1",
+ "kind": "Node",
+ "metadata": {
+  "annotations": {
+   "alpha.kubernetes.io/provided-node-ip": "192.168.5.15",
+   "flannel.alpha.coreos.com/backend-data": "{\"VNI\":1}",
+   "flannel.alpha.coreos.com/backend-type": "vxlan",
+   "flannel.alpha.coreos.com/kube-subnet-manager": "true",
+   "flannel.alpha.coreos.com/public-ip": "192.168.64.2",
+   "k3s.io/external-ip": "192.168.64.2",
+   "k3s.io/hostname": "lima-rancher-desktop",
+   "k3s.io/internal-ip": "192.168.5.15",
+   "k3s.io/node-args": "[\"server\",\"--kubelet-arg\",\"system-reserved=memory=4752712Ki\",\"--kubelet-arg\",\"eviction-hard=memory.available\\u003c256Mi,imagefs.available\\u003c5%,nodefs.available\\u003c5%\",\"--kubelet-arg\",\"enforce-node-allocatable=pods\",\"--https-listen-port\",\"6443\",\"--node-ip\",\"192.168.5.15\",\"--flannel-iface\",\"vznat\",\"--node-external-ip\",\"192.168.64.2\",\"--disable\",\"traefik\",\"--docker\",\"--resolv-conf\",\"/etc/rancher/k3s/resolv.conf\"]",
+   "k3s.io/node-config-hash": "HL2QB6XKIG5BACWIZEANPNXSYAUXHW5AR3RXGZ7EKWOAYZWZMBZQ====",
+   "k3s.io/node-env": "{\"K3S_DATA_DIR\":\"/var/lib/rancher/k3s/data/7599c76627af1f0c1dc1f7d467df661ffe5971643782b5d3b178f06a0fd5dfc6\"}",
+   "node.alpha.kubernetes.io/ttl": "0",
+   "volumes.kubernetes.io/controller-managed-attach-detach": "true"
+  },
+  "creationTimestamp": "2026-11-10T11:59:59Z",
+  "finalizers": [
+   "wrangler.cattle.io/node"
+  ],
+  "labels": {
+   "beta.kubernetes.io/arch": "arm64",
+   "beta.kubernetes.io/instance-type": "k3s",
+   "beta.kubernetes.io/os": "linux",
+   "kubernetes.io/arch": "arm64",
+   "kubernetes.io/hostname": "lima-rancher-desktop",
+   "kubernetes.io/os": "linux",
+   "node-role.kubernetes.io/control-plane": "true",
+   "node-role.kubernetes.io/master": "true",
+   "node.kubernetes.io/instance-type": "k3s"
+  },
+  "name": "lima-rancher-desktop",
+  "resourceVersion": "52423",
+  "uid": "b6376bd7-51e9-4040-97fa-755381bbaa30"
+ },
+ "spec": {
+  "podCIDR": "10.42.0.0/24",
+  "podCIDRs": [
+   "10.42.0.0/24"
+  ],
+  "providerID": "k3s://lima-rancher-desktop"
+ },
+ "status": {
+  "addresses": [
+   {
+    "address": "192.168.5.15",
+    "type": "InternalIP"
+   },
+   {
+    "address": "192.168.64.2",
+    "type": "ExternalIP"
+   },
+   {
+    "address": "lima-rancher-desktop",
+    "type": "Hostname"
+   }
+  ],
+  "allocatable": {
+   "cpu": "4",
+   "ephemeral-storage": "99833802265",
+   "hugepages-1Gi": "0",
+   "hugepages-2Mi": "0",
+   "hugepages-32Mi": "0",
+   "hugepages-64Ki": "0",
+   "memory": "1Gi",
+   "pods": "110"
+  },
+  "capacity": {
+   "cpu": "4",
+   "ephemeral-storage": "102625208Ki",
+   "hugepages-1Gi": "0",
+   "hugepages-2Mi": "0",
+   "hugepages-32Mi": "0",
+   "hugepages-64Ki": "0",
+   "memory": "6063432Ki",
+   "pods": "110"
+  },
+  "conditions": [
+   {
+    "lastHeartbeatTime": "2026-12-06T16:52:08Z",
+    "lastTransitionTime": "2026-12-06T16:11:17Z",
+    "message": "kubelet has sufficient memory available",
+    "reason": "KubeletHasSufficientMemory",
+    "status": "False",
+    "type": "MemoryPressure"
+   },
+   {
+    "lastHeartbeatTime": "2026-12-06T16:52:08Z",
+    "lastTransitionTime": "2026-12-04T20:20:55Z",
+    "message": "kubelet has no disk pressure",
+    "reason": "KubeletHasNoDiskPressure",
+    "status": "False",
+    "type": "DiskPressure"
+   },
+   {
+    "lastHeartbeatTime": "2026-12-06T16:52:08Z",
+    "lastTransitionTime": "2026-12-04T20:20:55Z",
+    "message": "kubelet has sufficient PID available",
+    "reason": "KubeletHasSufficientPID",
+    "status": "False",
+    "type": "PIDPressure"
+   },
+   {
+    "lastHeartbeatTime": "2026-12-06T16:52:08Z",
+    "lastTransitionTime": "2026-12-06T15:46:17Z",
+    "message": "kubelet is posting ready status",
+    "reason": "KubeletReady",
+    "status": "True",
+    "type": "Ready"
+   }
+  ],
+  "daemonEndpoints": {
+   "kubeletEndpoint": {
+    "Port": 10250
+   }
+  },
+  "nodeInfo": {
+   "architecture": "arm64",
+   "containerRuntimeVersion": "docker://29.9.2",
+   "kernelVersion": "6.18.60-0-virt",
+   "kubeProxyVersion": "v1.25.16+k3s4",
+   "kubeletVersion": "v1.25.16+k3s4",
+   "operatingSystem": "linux",
+   "osImage": "Alpine Linux v3.24"
+  }
+ }
+}

@@ -1,0 +1,5 @@
+
+Consumer group 'q1-m1-384-default-015107-g' has no active members.
+
+GROUP                      TOPIC                    PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID     HOST            CLIENT-ID
+q1-m1-384-default-015107-g q1-m1-384-default-015107 0          350571          700001          349430          -               -               -

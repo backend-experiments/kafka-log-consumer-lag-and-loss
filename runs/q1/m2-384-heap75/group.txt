@@ -1,0 +1,5 @@
+
+Warning: Consumer group 'q1-m2-384-heap75-011517-g' is rebalancing.
+
+GROUP                     TOPIC                   PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID     HOST            CLIENT-ID
+q1-m2-384-heap75-011517-g q1-m2-384-heap75-011517 0          603171          700001          96830           -               -               -

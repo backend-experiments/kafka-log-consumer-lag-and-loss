@@ -1,0 +1,3 @@
+
+GROUP                     TOPIC                   PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                                               HOST            CLIENT-ID
+q1-m2-384-heap75-015440-g q1-m2-384-heap75-015440 0          665518          700001          34483           consumer-q1-m2-384-heap75-015440-g-1-8e008e67-1026-4573-a05e-7893951e5b99 /172.19.0.1     consumer-q1-m2-384-heap75-015440-g-1

@@ -1,0 +1,17 @@
+{
+  "topic" : "q1-m1-384-default-010753",
+  "t0" : 1796573478924,
+  "maxHeap" : 127729664,
+  "gc" : "Copy+MarkSweepCompact",
+  "jvmArgs" : [ ],
+  "c0_heap" : 11076752,
+  "c0_t_ms" : 43802,
+  "c0_buffer" : 0,
+  "c0_consumed" : 0,
+  "c0_drained" : 0,
+  "c1_heap" : 11075840,
+  "c1_t_ms" : 107892,
+  "c1_buffer" : 0,
+  "c1_consumed" : 0,
+  "c1_drained" : 0
+}

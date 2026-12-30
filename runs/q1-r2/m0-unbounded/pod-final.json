@@ -1,0 +1,191 @@
+{
+    "apiVersion": "v1",
+    "kind": "Pod",
+    "metadata": {
+        "annotations": {
+            "kubectl.kubernetes.io/last-applied-configuration": "{\"apiVersion\":\"v1\",\"kind\":\"Pod\",\"metadata\":{\"annotations\":{},\"labels\":{\"app\":\"kexp-consumer\",\"cfg\":\"unbounded\"},\"name\":\"kexp-consumer\",\"namespace\":\"kexp\"},\"spec\":{\"containers\":[{\"args\":[\"consumer\",\"--spring.kafka.bootstrap-servers=192.168.5.15:29092\",\"--app.topic=q1-m0-unbounded-021215\",\"--app.out=/out\"],\"env\":[{\"name\":\"JAVA_OPTS\",\"value\":\"\"}],\"image\":\"kexp-app:local\",\"imagePullPolicy\":\"Never\",\"name\":\"consumer\",\"resources\":{\"requests\":{\"memory\":\"128Mi\"}},\"volumeMounts\":[{\"mountPath\":\"/out\",\"name\":\"out\"}]}],\"restartPolicy\":\"Always\",\"terminationGracePeriodSeconds\":5,\"volumes\":[{\"hostPath\":{\"path\":\"/tmp/kexp-runs/m0-unbounded\",\"type\":\"DirectoryOrCreate\"},\"name\":\"out\"}]}}\n"
+        },
+        "creationTimestamp": "2026-12-06T17:12:21Z",
+        "labels": {
+            "app": "kexp-consumer",
+            "cfg": "unbounded"
+        },
+        "name": "kexp-consumer",
+        "namespace": "kexp",
+        "resourceVersion": "52853",
+        "uid": "dcb2afc8-a65f-4ce1-9d7e-17cf4652d682"
+    },
+    "spec": {
+        "containers": [
+            {
+                "args": [
+                    "consumer",
+                    "--spring.kafka.bootstrap-servers=192.168.5.15:29092",
+                    "--app.topic=q1-m0-unbounded-021215",
+                    "--app.out=/out"
+                ],
+                "env": [
+                    {
+                        "name": "JAVA_OPTS"
+                    }
+                ],
+                "image": "kexp-app:local",
+                "imagePullPolicy": "Never",
+                "name": "consumer",
+                "resources": {
+                    "requests": {
+                        "memory": "128Mi"
+                    }
+                },
+                "terminationMessagePath": "/dev/termination-log",
+                "terminationMessagePolicy": "File",
+                "volumeMounts": [
+                    {
+                        "mountPath": "/out",
+                        "name": "out"
+                    },
+                    {
+                        "mountPath": "/var/run/secrets/kubernetes.io/serviceaccount",
+                        "name": "kube-api-access-rst56",
+                        "readOnly": true
+                    }
+                ]
+            }
+        ],
+        "dnsPolicy": "ClusterFirst",
+        "enableServiceLinks": true,
+        "nodeName": "lima-rancher-desktop",
+        "preemptionPolicy": "PreemptLowerPriority",
+        "priority": 0,
+        "restartPolicy": "Always",
+        "schedulerName": "default-scheduler",
+        "securityContext": {},
+        "serviceAccount": "default",
+        "serviceAccountName": "default",
+        "terminationGracePeriodSeconds": 5,
+        "tolerations": [
+            {
+                "effect": "NoExecute",
+                "key": "node.kubernetes.io/not-ready",
+                "operator": "Exists",
+                "tolerationSeconds": 300
+            },
+            {
+                "effect": "NoExecute",
+                "key": "node.kubernetes.io/unreachable",
+                "operator": "Exists",
+                "tolerationSeconds": 300
+            }
+        ],
+        "volumes": [
+            {
+                "hostPath": {
+                    "path": "/tmp/kexp-runs/m0-unbounded",
+                    "type": "DirectoryOrCreate"
+                },
+                "name": "out"
+            },
+            {
+                "name": "kube-api-access-rst56",
+                "projected": {
+                    "defaultMode": 420,
+                    "sources": [
+                        {
+                            "serviceAccountToken": {
+                                "expirationSeconds": 3607,
+                                "path": "token"
+                            }
+                        },
+                        {
+                            "configMap": {
+                                "items": [
+                                    {
+                                        "key": "ca.crt",
+                                        "path": "ca.crt"
+                                    }
+                                ],
+                                "name": "kube-root-ca.crt"
+                            }
+                        },
+                        {
+                            "downwardAPI": {
+                                "items": [
+                                    {
+                                        "fieldRef": {
+                                            "apiVersion": "v1",
+                                            "fieldPath": "metadata.namespace"
+                                        },
+                                        "path": "namespace"
+                                    }
+                                ]
+                            }
+                        }
+                    ]
+                }
+            }
+        ]
+    },
+    "status": {
+        "conditions": [
+            {
+                "lastProbeTime": null,
+                "lastTransitionTime": "2026-12-06T17:12:21Z",
+                "status": "True",
+                "type": "Initialized"
+            },
+            {
+                "lastProbeTime": null,
+                "lastTransitionTime": "2026-12-06T17:14:16Z",
+                "reason": "PodFailed",
+                "status": "False",
+                "type": "Ready"
+            },
+            {
+                "lastProbeTime": null,
+                "lastTransitionTime": "2026-12-06T17:14:16Z",
+                "reason": "PodFailed",
+                "status": "False",
+                "type": "ContainersReady"
+            },
+            {
+                "lastProbeTime": null,
+                "lastTransitionTime": "2026-12-06T17:12:21Z",
+                "status": "True",
+                "type": "PodScheduled"
+            }
+        ],
+        "containerStatuses": [
+            {
+                "containerID": "docker://271241cdfbcf2a7d9b54884bb8452c66f85027f03159e8d794f442563c7ddfad",
+                "image": "kexp-app:local",
+                "imageID": "docker-pullable://kexp-app@sha256:5a4e72a5ba5ef81b994e64a7062942d1d49e9b72e679b4b18102c2fbe17ba628",
+                "lastState": {},
+                "name": "consumer",
+                "ready": false,
+                "restartCount": 0,
+                "started": false,
+                "state": {
+                    "terminated": {
+                        "containerID": "docker://271241cdfbcf2a7d9b54884bb8452c66f85027f03159e8d794f442563c7ddfad",
+                        "exitCode": 143,
+                        "finishedAt": "2026-12-06T17:14:16Z",
+                        "reason": "Error",
+                        "startedAt": "2026-12-06T17:12:22Z"
+                    }
+                }
+            }
+        ],
+        "hostIP": "192.168.5.15",
+        "message": "The node was low on resource: memory. Container consumer was using 1010584Ki, which exceeds its request of 128Mi. ",
+        "phase": "Failed",
+        "podIP": "10.42.0.81",
+        "podIPs": [
+            {
+                "ip": "10.42.0.81"
+            }
+        ],
+        "qosClass": "Burstable",
+        "reason": "Evicted",
+        "startTime": "2026-12-06T17:12:21Z"
+    }
+}

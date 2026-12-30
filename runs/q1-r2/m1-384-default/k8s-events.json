@@ -1,0 +1,492 @@
+{
+    "apiVersion": "v1",
+    "items": [
+        {
+            "action": "Binding",
+            "apiVersion": "v1",
+            "eventTime": "2026-12-06T16:48:12.856011Z",
+            "firstTimestamp": null,
+            "involvedObject": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "kexp-neighbor",
+                "namespace": "kexp",
+                "resourceVersion": "52336",
+                "uid": "3b853a89-75db-4d51-8fca-290d87015915"
+            },
+            "kind": "Event",
+            "lastTimestamp": null,
+            "message": "Successfully assigned kexp/kexp-neighbor to lima-rancher-desktop",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:48:12Z",
+                "name": "kexp-neighbor.18eeb812f0c8d82c",
+                "namespace": "kexp",
+                "resourceVersion": "52338",
+                "uid": "7fbc50f6-d3e6-42de-bd81-c97cdf72a3cb"
+            },
+            "reason": "Scheduled",
+            "reportingComponent": "default-scheduler",
+            "reportingInstance": "default-scheduler-lima-rancher-desktop",
+            "source": {},
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-06T16:48:13Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{neighbor}",
+                "kind": "Pod",
+                "name": "kexp-neighbor",
+                "namespace": "kexp",
+                "resourceVersion": "52337",
+                "uid": "3b853a89-75db-4d51-8fca-290d87015915"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-06T16:48:13Z",
+            "message": "Container image \"kexp-app:local\" already present on machine",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:48:13Z",
+                "name": "kexp-neighbor.18eeb81321d1a63d",
+                "namespace": "kexp",
+                "resourceVersion": "52345",
+                "uid": "1f817588-4958-430d-a732-25b1a50b2ed2"
+            },
+            "reason": "Pulled",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "lima-rancher-desktop",
+            "source": {
+                "component": "kubelet",
+                "host": "lima-rancher-desktop"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-06T16:48:13Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{neighbor}",
+                "kind": "Pod",
+                "name": "kexp-neighbor",
+                "namespace": "kexp",
+                "resourceVersion": "52337",
+                "uid": "3b853a89-75db-4d51-8fca-290d87015915"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-06T16:48:13Z",
+            "message": "Created container neighbor",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:48:13Z",
+                "name": "kexp-neighbor.18eeb81326fdccfd",
+                "namespace": "kexp",
+                "resourceVersion": "52346",
+                "uid": "b478b9b5-9642-4f28-9a47-8f1efd92fc2a"
+            },
+            "reason": "Created",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "lima-rancher-desktop",
+            "source": {
+                "component": "kubelet",
+                "host": "lima-rancher-desktop"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-06T16:48:13Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{neighbor}",
+                "kind": "Pod",
+                "name": "kexp-neighbor",
+                "namespace": "kexp",
+                "resourceVersion": "52337",
+                "uid": "3b853a89-75db-4d51-8fca-290d87015915"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-06T16:48:13Z",
+            "message": "Started container neighbor",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:48:13Z",
+                "name": "kexp-neighbor.18eeb8132a323513",
+                "namespace": "kexp",
+                "resourceVersion": "52347",
+                "uid": "8e2b819b-dd26-42b3-b008-2cf3a2f6c983"
+            },
+            "reason": "Started",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "lima-rancher-desktop",
+            "source": {
+                "component": "kubelet",
+                "host": "lima-rancher-desktop"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-06T16:48:14Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{neighbor}",
+                "kind": "Pod",
+                "name": "kexp-neighbor",
+                "namespace": "kexp",
+                "resourceVersion": "52337",
+                "uid": "3b853a89-75db-4d51-8fca-290d87015915"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-06T16:48:14Z",
+            "message": "Readiness probe failed: Get \"http://10.42.0.74:8080/healthz\": dial tcp 10.42.0.74:8080: connect: connection refused",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:48:14Z",
+                "name": "kexp-neighbor.18eeb81343027776",
+                "namespace": "kexp",
+                "resourceVersion": "52349",
+                "uid": "5d6d263c-b01a-410a-8239-bfd97f668176"
+            },
+            "reason": "Unhealthy",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "lima-rancher-desktop",
+            "source": {
+                "component": "kubelet",
+                "host": "lima-rancher-desktop"
+            },
+            "type": "Warning"
+        },
+        {
+            "action": "Binding",
+            "apiVersion": "v1",
+            "eventTime": "2026-12-06T16:48:23.323084Z",
+            "firstTimestamp": null,
+            "involvedObject": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "kexp-consumer",
+                "namespace": "kexp",
+                "resourceVersion": "52357",
+                "uid": "87cc2f5d-18ac-4512-9aa0-93afe5fef74e"
+            },
+            "kind": "Event",
+            "lastTimestamp": null,
+            "message": "Successfully assigned kexp/kexp-consumer to lima-rancher-desktop",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:48:23Z",
+                "name": "kexp-consumer.18eeb81560abb8a8",
+                "namespace": "kexp",
+                "resourceVersion": "52359",
+                "uid": "33e817b2-68b1-4e43-ae36-87b68e1201d2"
+            },
+            "reason": "Scheduled",
+            "reportingComponent": "default-scheduler",
+            "reportingInstance": "default-scheduler-lima-rancher-desktop",
+            "source": {},
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-06T16:48:24Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{consumer}",
+                "kind": "Pod",
+                "name": "kexp-consumer",
+                "namespace": "kexp",
+                "resourceVersion": "52358",
+                "uid": "87cc2f5d-18ac-4512-9aa0-93afe5fef74e"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-06T16:48:24Z",
+            "message": "Container image \"kexp-app:local\" already present on machine",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:48:24Z",
+                "name": "kexp-consumer.18eeb81590a2d3aa",
+                "namespace": "kexp",
+                "resourceVersion": "52361",
+                "uid": "22dacaa8-f585-4711-a1d9-3d25bafde739"
+            },
+            "reason": "Pulled",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "lima-rancher-desktop",
+            "source": {
+                "component": "kubelet",
+                "host": "lima-rancher-desktop"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-06T16:48:24Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{consumer}",
+                "kind": "Pod",
+                "name": "kexp-consumer",
+                "namespace": "kexp",
+                "resourceVersion": "52358",
+                "uid": "87cc2f5d-18ac-4512-9aa0-93afe5fef74e"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-06T16:48:24Z",
+            "message": "Created container consumer",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:48:24Z",
+                "name": "kexp-consumer.18eeb81592b48370",
+                "namespace": "kexp",
+                "resourceVersion": "52362",
+                "uid": "a7f7d7e9-959e-489c-8321-4314e9afd0b7"
+            },
+            "reason": "Created",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "lima-rancher-desktop",
+            "source": {
+                "component": "kubelet",
+                "host": "lima-rancher-desktop"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-06T16:48:24Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{consumer}",
+                "kind": "Pod",
+                "name": "kexp-consumer",
+                "namespace": "kexp",
+                "resourceVersion": "52358",
+                "uid": "87cc2f5d-18ac-4512-9aa0-93afe5fef74e"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-06T16:48:24Z",
+            "message": "Started container consumer",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:48:24Z",
+                "name": "kexp-consumer.18eeb81594f27c20",
+                "namespace": "kexp",
+                "resourceVersion": "52363",
+                "uid": "d7bc1a2d-871e-4fb6-a40d-f6002bd0832d"
+            },
+            "reason": "Started",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "lima-rancher-desktop",
+            "source": {
+                "component": "kubelet",
+                "host": "lima-rancher-desktop"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-06T16:50:56Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{consumer}",
+                "kind": "Pod",
+                "name": "kexp-consumer",
+                "namespace": "kexp",
+                "resourceVersion": "52358",
+                "uid": "87cc2f5d-18ac-4512-9aa0-93afe5fef74e"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-06T16:50:56Z",
+            "message": "Stopping container consumer",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:50:56Z",
+                "name": "kexp-consumer.18eeb8390b645465",
+                "namespace": "kexp",
+                "resourceVersion": "52397",
+                "uid": "df7a6c7f-d4b0-46a3-bbe3-36b17fd7f319"
+            },
+            "reason": "Killing",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "lima-rancher-desktop",
+            "source": {
+                "component": "kubelet",
+                "host": "lima-rancher-desktop"
+            },
+            "type": "Normal"
+        },
+        {
+            "action": "Binding",
+            "apiVersion": "v1",
+            "eventTime": "2026-12-06T16:51:08.987568Z",
+            "firstTimestamp": null,
+            "involvedObject": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "kexp-consumer",
+                "namespace": "kexp",
+                "resourceVersion": "52404",
+                "uid": "62bdb25f-948c-4f63-b133-88c4f6b30c77"
+            },
+            "kind": "Event",
+            "lastTimestamp": null,
+            "message": "Successfully assigned kexp/kexp-consumer to lima-rancher-desktop",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:51:08Z",
+                "name": "kexp-consumer.18eeb83bf30b178b",
+                "namespace": "kexp",
+                "resourceVersion": "52406",
+                "uid": "06a43cb4-b807-4bf7-8479-5028173ce83f"
+            },
+            "reason": "Scheduled",
+            "reportingComponent": "default-scheduler",
+            "reportingInstance": "default-scheduler-lima-rancher-desktop",
+            "source": {},
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-06T16:54:08Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{consumer}",
+                "kind": "Pod",
+                "name": "kexp-consumer",
+                "namespace": "kexp",
+                "resourceVersion": "52405",
+                "uid": "62bdb25f-948c-4f63-b133-88c4f6b30c77"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-06T16:54:08Z",
+            "message": "Back-off restarting failed container",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:54:08Z",
+                "name": "kexp-consumer.18eeb865aa508d23",
+                "namespace": "kexp",
+                "resourceVersion": "52453",
+                "uid": "b2fd10eb-1a58-46ed-8de1-b1bc74ec72b3"
+            },
+            "reason": "BackOff",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "lima-rancher-desktop",
+            "source": {
+                "component": "kubelet",
+                "host": "lima-rancher-desktop"
+            },
+            "type": "Warning"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 3,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-06T16:51:09Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{consumer}",
+                "kind": "Pod",
+                "name": "kexp-consumer",
+                "namespace": "kexp",
+                "resourceVersion": "52405",
+                "uid": "62bdb25f-948c-4f63-b133-88c4f6b30c77"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-06T16:54:23Z",
+            "message": "Container image \"kexp-app:local\" already present on machine",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:51:09Z",
+                "name": "kexp-consumer.18eeb83c0e3dcd52",
+                "namespace": "kexp",
+                "resourceVersion": "52459",
+                "uid": "3525cf58-a42a-4cf5-abc2-6ad3e7c54ef7"
+            },
+            "reason": "Pulled",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "lima-rancher-desktop",
+            "source": {
+                "component": "kubelet",
+                "host": "lima-rancher-desktop"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 3,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-06T16:51:09Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{consumer}",
+                "kind": "Pod",
+                "name": "kexp-consumer",
+                "namespace": "kexp",
+                "resourceVersion": "52405",
+                "uid": "62bdb25f-948c-4f63-b133-88c4f6b30c77"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-06T16:54:23Z",
+            "message": "Created container consumer",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:51:09Z",
+                "name": "kexp-consumer.18eeb83c10d2e976",
+                "namespace": "kexp",
+                "resourceVersion": "52460",
+                "uid": "44fe3b2e-71d0-4fc3-ab2c-a3723ee877df"
+            },
+            "reason": "Created",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "lima-rancher-desktop",
+            "source": {
+                "component": "kubelet",
+                "host": "lima-rancher-desktop"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 3,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-06T16:51:09Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{consumer}",
+                "kind": "Pod",
+                "name": "kexp-consumer",
+                "namespace": "kexp",
+                "resourceVersion": "52405",
+                "uid": "62bdb25f-948c-4f63-b133-88c4f6b30c77"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-06T16:54:23Z",
+            "message": "Started container consumer",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:51:09Z",
+                "name": "kexp-consumer.18eeb83c1279acad",
+                "namespace": "kexp",
+                "resourceVersion": "52461",
+                "uid": "3ef1a3be-ef7b-4574-b748-58a38079d823"
+            },
+            "reason": "Started",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "lima-rancher-desktop",
+            "source": {
+                "component": "kubelet",
+                "host": "lima-rancher-desktop"
+            },
+            "type": "Normal"
+        }
+    ],
+    "kind": "List",
+    "metadata": {
+        "resourceVersion": ""
+    }
+}

@@ -1,0 +1,3 @@
+
+GROUP                     TOPIC                   PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                                               HOST            CLIENT-ID
+q1-check1-nomark-014815-g q1-check1-nomark-014815 0          60001           60001           0               consumer-q1-check1-nomark-014815-g-1-e01102fc-4eac-4871-baa8-c7a50029c15e /172.19.0.1     consumer-q1-check1-nomark-014815-g-1

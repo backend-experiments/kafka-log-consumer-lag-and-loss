@@ -1,0 +1,118 @@
+{
+  "run": "m0-unbounded",
+  "sent": 700000,
+  "producerAcked": 700000,
+  "producerFailed": 0,
+  "committedOffset": 651719,
+  "endOffset": 700001,
+  "instances": [
+    {
+      "dir": "kexp-consumer-1796577142627",
+      "t0": 1796577142627,
+      "first": 0,
+      "lastDrained": 21506,
+      "drained": 21507,
+      "consumed": 651718,
+      "contiguous": true,
+      "maxHeap": 1553989632,
+      "gc": "G1 Young Generation+G1 Old Generation"
+    }
+  ],
+  "alive": false,
+  "drainedUnique": 21507,
+  "drainedCommitted": 21507,
+  "redrainedOverlap": 0,
+  "lost": 630211,
+  "remainingLag": 48282,
+  "remainingAliveBufferCommitted": 0,
+  "balance": {
+    "sent": 700000,
+    "sum": 700000
+  },
+  "deadInstanceCheck": [],
+  "checkpoints": {
+    "c0_heap": 11364680,
+    "c0_t_ms": 37375,
+    "c0_buffer": 0,
+    "c0_consumed": 0,
+    "c0_drained": 0,
+    "c1_heap": 11413064,
+    "c1_t_ms": 101375,
+    "c1_buffer": 0,
+    "c1_consumed": 0,
+    "c1_drained": 0,
+    "lagAtC1": 640076,
+    "catchupMs": 2673,
+    "bufferPeakBeforeC2": 637951,
+    "c2_heap": 445654848,
+    "c2_t_ms": 104752,
+    "c2_buffer": 637772,
+    "c2_consumed": 642746,
+    "c2_drained": 4974
+  },
+  "perMsgHeapB": 680.9489410008592,
+  "heapDeltaC1C0MB": 0.048384,
+  "neighbor": {
+    "baselineMedianP99ms": 5.194,
+    "baselineHalfVariation": 0.09811676082862537,
+    "eventMaxP99ms": 79.515,
+    "eventMedianP99ms": 5.135,
+    "eventMaxOverBaseline": 15.309010396611475,
+    "eventFailedReqs": 0,
+    "restartsMax": 0
+  },
+  "consumer": {
+    "restartsMax": 0,
+    "terminations": [
+      [
+        "Error",
+        "143",
+        "final"
+      ]
+    ],
+    "podReasons": [
+      "Evicted"
+    ],
+    "phases": [
+      "Failed",
+      "Pending",
+      "Running"
+    ],
+    "oomeInLogs": 0
+  },
+  "node": {
+    "memoryPressureSeen": true,
+    "notReadySeen": false
+  },
+  "cgroup": {
+    "kubepodsMax": 1342177280.0,
+    "kubepodsPeak": 1342177280.0,
+    "kubepodsOomKillDelta": 0.0,
+    "consumerPeak": 1050902528.0,
+    "consumerOomKillDelta": 0.0,
+    "consumerPsiFull10Max": null,
+    "kubepodsPsiFull10Max": null,
+    "neighborPeak": 205500416.0,
+    "vmMemAvailableMinKB": 2407200.0
+  },
+  "k8sEvents": {
+    "kexp-neighbor:Scheduled": 1,
+    "kexp-neighbor:Pulled": 1,
+    "kexp-neighbor:Created": 1,
+    "kexp-neighbor:Started": 1,
+    "kexp-neighbor:Unhealthy": 1,
+    "kexp-consumer:Scheduled": 2,
+    "kexp-consumer:BackOff": 1,
+    "kexp-consumer:Pulled": 4,
+    "kexp-consumer:Created": 4,
+    "kexp-consumer:Started": 4,
+    "kexp-consumer:Killing": 2,
+    "kexp-consumer:Evicted": 1
+  },
+  "watch": {
+    "hostFreeMinPct": 27,
+    "vmMemAvailableMinKB": 2405284,
+    "dockerPsMaxS": 0.36,
+    "abort": ""
+  }
+}

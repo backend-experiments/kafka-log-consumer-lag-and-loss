@@ -1,0 +1,6 @@
+t_ms,event,detail
+133,connector_put,{"name":"es-sink-q2-e2-esstop-r12-012934";"config":{"connector.class":"io.confluent.connect.elasticsearch.ElasticsearchSinkConnector";"tasks.max":"1";"topics":"q2-e2-esstop-r12-012934";"connection.url
+1160,task_state,RUNNING
+1600,task_state,RUNNING
+34875,es_stop,0:kexp-es
+62388,es_start,0:kexp-es

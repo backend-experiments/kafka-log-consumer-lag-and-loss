@@ -1,0 +1,7 @@
+t_ms,event,detail
+153,connector_put,{"name":"es-sink-q2-k2-kill-auto-013425";"config":{"connector.class":"io.confluent.connect.elasticsearch.ElasticsearchSinkConnector";"tasks.max":"1";"topics":"q2-k2-kill-auto-013425";"connection.url":
+1181,task_state,RUNNING
+1543,task_state,RUNNING
+62989,connect_kill,pid=9927 0:
+63118,task_state,ERR
+96369,task_state,RUNNING

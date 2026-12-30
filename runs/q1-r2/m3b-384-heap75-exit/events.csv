@@ -1,0 +1,9 @@
+epoch_ms,event
+1796576913171,prep cfg=c3 topic=q1-m3b-384-heap75-exit-020833
+1796576925560,measure kind=main live_s=60
+1796576932533,baseline_start
+1796576962579,producer_start
+1796577087319,producer_end
+1796577117528,snapshot
+1796577121869,measured
+1796577135146,finished

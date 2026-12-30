@@ -1,0 +1,12 @@
+epoch_ms,event
+1796573273173,prep cfg=c1 topic=q1-m1-384-default-010753
+1796573277329,measure kind=main live_s=60
+1796573367457,pod not ready
+1796573485000,retry_after_memory_pressure_taint
+1796573485958,measure kind=main live_s=60
+1796573491661,baseline_start
+1796573521737,producer_start
+1796573648418,producer_end
+1796573678535,snapshot
+1796573682301,measured
+1796573710422,finished

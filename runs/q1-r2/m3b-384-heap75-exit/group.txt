@@ -1,0 +1,5 @@
+
+Warning: Consumer group 'q1-m3b-384-heap75-exit-020833-g' is rebalancing.
+
+GROUP                           TOPIC                         PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID     HOST            CLIENT-ID
+q1-m3b-384-heap75-exit-020833-g q1-m3b-384-heap75-exit-020833 0          601661          700001          98340           -               -               -

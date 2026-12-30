@@ -1,0 +1,9 @@
+epoch_ms,event
+1796572897208,prep cfg=unbounded topic=q1-check2-60k-010137
+1796572902062,measure kind=check60k live_s=60
+1796572908099,baseline_start
+1796572938199,producer_start
+1796573006714,producer_end
+1796573036924,snapshot
+1796573040339,measured
+1796573048981,finished

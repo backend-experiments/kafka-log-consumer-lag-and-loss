@@ -1,0 +1,9 @@
+epoch_ms,event
+1796575695432,prep cfg=unbounded topic=q1-check1-nomark-014815
+1796575703772,measure kind=mark live_s=60
+1796575711550,baseline_start
+1796575741588,producer_start
+1796575803970,producer_end
+1796575834107,snapshot
+1796575838023,measured
+1796575859347,finished

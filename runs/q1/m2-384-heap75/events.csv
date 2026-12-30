@@ -1,0 +1,9 @@
+epoch_ms,event
+1796573717164,prep cfg=c2 topic=q1-m2-384-heap75-011517
+1796573721366,measure kind=main live_s=60
+1796573727039,baseline_start
+1796573757095,producer_start
+1796573881896,producer_end
+1796573912005,snapshot
+1796573915705,measured
+1796573952933,finished

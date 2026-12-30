@@ -1,0 +1,151 @@
+{
+  "run": "m2-384-heap75",
+  "sent": 700000,
+  "producerAcked": 700000,
+  "producerFailed": 0,
+  "committedOffset": 665518,
+  "endOffset": 700001,
+  "instances": [
+    {
+      "dir": "kexp-consumer-1796576088216",
+      "t0": 1796576088216,
+      "first": 0,
+      "lastDrained": 2000,
+      "drained": 2001,
+      "consumed": 317500,
+      "contiguous": true,
+      "maxHeap": 291962880,
+      "gc": "Copy+MarkSweepCompact"
+    },
+    {
+      "dir": "kexp-consumer-1796576192907",
+      "t0": 1796576192907,
+      "first": 317500,
+      "lastDrained": 319247,
+      "drained": 1748,
+      "consumed": 296420,
+      "contiguous": true,
+      "maxHeap": 291962880,
+      "gc": "Copy+MarkSweepCompact"
+    },
+    {
+      "dir": "kexp-consumer-1796576252221",
+      "t0": 1796576252221,
+      "first": 613920,
+      "lastDrained": 632926,
+      "drained": 19007,
+      "consumed": 86080,
+      "contiguous": true,
+      "maxHeap": 291962880,
+      "gc": "Copy+MarkSweepCompact"
+    }
+  ],
+  "alive": true,
+  "drainedUnique": 22756,
+  "drainedCommitted": 22756,
+  "redrainedOverlap": 0,
+  "lost": 610171,
+  "remainingLag": 34483,
+  "remainingAliveBufferCommitted": 32590,
+  "balance": {
+    "sent": 700000,
+    "sum": 700000
+  },
+  "deadInstanceCheck": [
+    {
+      "inst": "kexp-consumer-1796576088216",
+      "ledgerBuffer": 315499,
+      "gapToNext": 315499,
+      "consumedEndToNext": 0
+    },
+    {
+      "inst": "kexp-consumer-1796576192907",
+      "ledgerBuffer": 294672,
+      "gapToNext": 294672,
+      "consumedEndToNext": 0
+    }
+  ],
+  "checkpoints": {
+    "c0_heap": 11175168,
+    "c0_t_ms": 37160,
+    "c0_buffer": 0,
+    "c0_consumed": 0,
+    "c0_drained": 0,
+    "c1_heap": 11087016,
+    "c1_t_ms": 101246,
+    "c1_buffer": 0,
+    "c1_consumed": 0,
+    "c1_drained": 0
+  },
+  "perMsgHeapB": null,
+  "heapDeltaC1C0MB": -0.088152,
+  "neighbor": {
+    "baselineMedianP99ms": 5.653,
+    "baselineHalfVariation": 0.13256277401355124,
+    "eventMaxP99ms": 159.123,
+    "eventMedianP99ms": 5.171,
+    "eventMaxOverBaseline": 28.148416769856713,
+    "eventFailedReqs": 0,
+    "restartsMax": 0
+  },
+  "consumer": {
+    "restartsMax": 2,
+    "terminations": [
+      [
+        "OOMKilled",
+        "137",
+        "2026-12-06T16:56:31Z"
+      ],
+      [
+        "OOMKilled",
+        "137",
+        "2026-12-06T16:57:17Z"
+      ],
+      [
+        "OOMKilled",
+        "137",
+        "final"
+      ]
+    ],
+    "podReasons": [],
+    "phases": [
+      "Pending",
+      "Running"
+    ],
+    "oomeInLogs": 0
+  },
+  "node": {
+    "memoryPressureSeen": false,
+    "notReadySeen": false
+  },
+  "cgroup": {
+    "kubepodsMax": 1342177280.0,
+    "kubepodsPeak": 809259008.0,
+    "kubepodsOomKillDelta": 2.0,
+    "consumerPeak": 337416192.0,
+    "consumerOomKillDelta": 2.0,
+    "consumerPsiFull10Max": null,
+    "kubepodsPsiFull10Max": null,
+    "neighborPeak": 268152832.0,
+    "vmMemAvailableMinKB": 3193748.0
+  },
+  "k8sEvents": {
+    "kexp-neighbor:Scheduled": 1,
+    "kexp-neighbor:Pulled": 1,
+    "kexp-neighbor:Created": 1,
+    "kexp-neighbor:Started": 1,
+    "kexp-neighbor:Unhealthy": 1,
+    "kexp-consumer:Scheduled": 3,
+    "kexp-consumer:Pulled": 7,
+    "kexp-consumer:Created": 7,
+    "kexp-consumer:Started": 7,
+    "kexp-consumer:Killing": 2,
+    "kexp-consumer:BackOff": 2
+  },
+  "watch": {
+    "hostFreeMinPct": 31,
+    "vmMemAvailableMinKB": 3236052,
+    "dockerPsMaxS": 0.13,
+    "abort": ""
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "topic" : "q1-m2-384-heap75-011517",
+  "t0" : 1796573719962,
+  "maxHeap" : 291962880,
+  "gc" : "Copy+MarkSweepCompact",
+  "jvmArgs" : [ "-XX:MaxRAMPercentage=75" ],
+  "c0_heap" : 11174432,
+  "c0_t_ms" : 37857,
+  "c0_buffer" : 0,
+  "c0_consumed" : 0,
+  "c0_drained" : 0,
+  "c1_heap" : 11107696,
+  "c1_t_ms" : 101923,
+  "c1_buffer" : 0,
+  "c1_consumed" : 0,
+  "c1_drained" : 0
+}

@@ -1,0 +1,5 @@
+
+Consumer group 'q1-m0-unbounded-021215-g' has no active members.
+
+GROUP                    TOPIC                  PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID     HOST            CLIENT-ID
+q1-m0-unbounded-021215-g q1-m0-unbounded-021215 0          651719          700001          48282           -               -               -

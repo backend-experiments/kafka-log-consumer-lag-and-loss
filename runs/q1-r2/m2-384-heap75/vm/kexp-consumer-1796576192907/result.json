@@ -1,0 +1,7 @@
+{
+  "topic" : "q1-m2-384-heap75-015440",
+  "t0" : 1796576192907,
+  "maxHeap" : 291962880,
+  "gc" : "Copy+MarkSweepCompact",
+  "jvmArgs" : [ "-XX:MaxRAMPercentage=75" ]
+}

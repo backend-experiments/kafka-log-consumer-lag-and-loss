@@ -1,0 +1,3 @@
+
+GROUP                  TOPIC                PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                                            HOST            CLIENT-ID
+q1-check2-60k-010137-g q1-check2-60k-010137 0          120001          120001          0               consumer-q1-check2-60k-010137-g-1-1820019e-a88d-406e-aa31-26b80fa51f24 /172.19.0.1     consumer-q1-check2-60k-010137-g-1

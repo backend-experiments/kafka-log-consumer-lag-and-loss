@@ -1,0 +1,59 @@
+# Kafka 브로커 겸 컨트롤러 1 (KRaft, 768MiB / 힙 384m). 질문 2 는 --profile q2 로 ES · Connect 를 더한다.
+# 리스너: HOST(맥 → localhost:9092), POD(k3s 파드 → 노드 IP:29092), INTERNAL(compose 안 → kexp-kafka:19092)
+name: kexp
+services:
+  kafka:
+    image: apache/kafka:3.9.1
+    container_name: kexp-kafka
+    ports: ["9092:9092", "29092:29092"]
+    mem_limit: 768m
+    environment:
+      KAFKA_NODE_ID: 1
+      KAFKA_PROCESS_ROLES: broker,controller
+      KAFKA_LISTENERS: HOST://:9092,POD://:29092,INTERNAL://:19092,CONTROLLER://:9093
+      KAFKA_ADVERTISED_LISTENERS: HOST://localhost:9092,POD://${KEXP_NODE_IP:-192.168.5.15}:29092,INTERNAL://kexp-kafka:19092
+      KAFKA_INTER_BROKER_LISTENER_NAME: INTERNAL
+      KAFKA_CONTROLLER_LISTENER_NAMES: CONTROLLER
+      KAFKA_LISTENER_SECURITY_PROTOCOL_MAP: CONTROLLER:PLAINTEXT,HOST:PLAINTEXT,POD:PLAINTEXT,INTERNAL:PLAINTEXT
+      KAFKA_CONTROLLER_QUORUM_VOTERS: 1@localhost:9093
+      KAFKA_OFFSETS_TOPIC_REPLICATION_FACTOR: 1
+      KAFKA_TRANSACTION_STATE_LOG_REPLICATION_FACTOR: 1
+      KAFKA_TRANSACTION_STATE_LOG_MIN_ISR: 1
+      KAFKA_GROUP_INITIAL_REBALANCE_DELAY_MS: 0
+      KAFKA_AUTO_CREATE_TOPICS_ENABLE: "false"
+      KAFKA_HEAP_OPTS: "-Xmx384m -Xms384m"
+  es:
+    profiles: [q2]
+    image: docker.elastic.co/elasticsearch/elasticsearch:8.17.4
+    container_name: kexp-es
+    ports: ["9200:9200"]
+    mem_limit: 1g
+    environment:
+      discovery.type: single-node
+      xpack.security.enabled: "false"
+      ES_JAVA_OPTS: "-Xms512m -Xmx512m"
+  connect:
+    profiles: [q2]
+    image: kexp-connect:local
+    build: ./connect
+    container_name: kexp-connect
+    depends_on: [kafka, es]
+    ports: ["8083:8083"]
+    mem_limit: 1g
+    restart: unless-stopped
+    environment:
+      KAFKA_HEAP_OPTS: "-Xms384m -Xmx384m"
+      CONNECT_BOOTSTRAP_SERVERS: kexp-kafka:19092
+      CONNECT_REST_ADVERTISED_HOST_NAME: kexp-connect
+      CONNECT_GROUP_ID: kexp-connect
+      CONNECT_CONFIG_STORAGE_TOPIC: _connect-configs
+      CONNECT_OFFSET_STORAGE_TOPIC: _connect-offsets
+      CONNECT_STATUS_STORAGE_TOPIC: _connect-status
+      CONNECT_CONFIG_STORAGE_REPLICATION_FACTOR: 1
+      CONNECT_OFFSET_STORAGE_REPLICATION_FACTOR: 1
+      CONNECT_STATUS_STORAGE_REPLICATION_FACTOR: 1
+      CONNECT_KEY_CONVERTER: org.apache.kafka.connect.storage.StringConverter
+      CONNECT_VALUE_CONVERTER: org.apache.kafka.connect.json.JsonConverter
+      CONNECT_VALUE_CONVERTER_SCHEMAS_ENABLE: "false"
+      CONNECT_OFFSET_FLUSH_INTERVAL_MS: 5000
+      CONNECT_PLUGIN_PATH: /usr/share/java,/usr/share/confluent-hub-components

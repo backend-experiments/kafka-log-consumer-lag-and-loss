@@ -1,0 +1,7 @@
+{
+  "topic" : "q1-m3-384-heap75-exit-015820",
+  "t0" : 1796576304748,
+  "maxHeap" : 291962880,
+  "gc" : "Copy+MarkSweepCompact",
+  "jvmArgs" : [ "-XX:MaxRAMPercentage=75", "-XX:+ExitOnOutOfMemoryError" ]
+}
